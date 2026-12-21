@@ -7,7 +7,7 @@
       "devDependencies": {
         "@11ty/eleventy": "^3.1.6",
         "@11ty/eleventy-img": "^7.0.0",
-        "@shopify/liquid-html-parser": "^2.9.2",
+        "@shopify/liquid-html-parser": "^2.13.0",
         "@shopify/prettier-plugin-liquid": "^1.10.3",
         "@tailwindcss/cli": "^4.3.1",
         "npm-run-all": "^4.1.5",
@@ -137,7 +137,7 @@
 
     "@rgrove/parse-xml": ["@rgrove/parse-xml@5.2.0", "", {}, "sha512-UDu4Ha/ZAEI0O/Vw869KWwMM0gksSO6GY217cPO9MsEeAq9Nkj3ISB5gVZZimoUAy0NOPurf4zTMNJg4njEz2w=="],
 
-    "@shopify/liquid-html-parser": ["@shopify/liquid-html-parser@2.9.2", "", { "dependencies": { "line-column": "^1.0.2", "ohm-js": "^17.0.0" } }, "sha512-2XJYqHaZxEBwuufGhzIZ0M6m9YA4HS7YlVOiZtYanFgkmoQeJm1c0JhKcuCXU5C1pc2M0rt1XzBX8SgWv7l8Ww=="],
+    "@shopify/liquid-html-parser": ["@shopify/liquid-html-parser@2.13.0", "", { "dependencies": { "line-column": "^1.0.2" } }, "sha512-XKNDILfPDSnl9D7xBNSigm3foG1e8/yH+l9+mrjb5JX5vEuQGGms53YLftuEKykljnb6t4po5WH/VecQzewtvA=="],
 
     "@shopify/prettier-plugin-liquid": ["@shopify/prettier-plugin-liquid@1.10.3", "", { "dependencies": { "@shopify/liquid-html-parser": "^2.9.2", "html-styles": "^1.0.0" }, "peerDependencies": { "prettier": "^2.0.0 || ^3.0.0" } }, "sha512-MSI3e3+EksyrkeP4Mk7WnZkySterxukyi7U1pPLUIVaE2zhxLIMEDLA2Ew7fFFNNQ0P2FXF0nzqk+aN/Hi2/IA=="],
 
@@ -542,8 +542,6 @@
     "object.assign": ["object.assign@4.1.7", "", { "dependencies": { "call-bind": "^1.0.8", "call-bound": "^1.0.3", "define-properties": "^1.2.1", "es-object-atoms": "^1.0.0", "has-symbols": "^1.1.0", "object-keys": "^1.1.1" } }, "sha512-nK28WOo+QIjBkDduTINE4JkF/UJJKyf2EJxvJKfblDpyg0Q+pkOHNTL0Qwy6NP6FhE/EnzV73BxxqcJaXY9anw=="],
 
     "obug": ["obug@3.0.0", "", {}, "sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw=="],
-
-    "ohm-js": ["ohm-js@17.3.0", "", {}, "sha512-LySMdjweN1hKBMMV8lM44+1wiewkndDNNJxtgVAscs7y683MXCdQZLsIaw64/p8NuqYbKOWZoHIOA5DU/xchoA=="],
 
     "on-finished": ["on-finished@2.4.1", "", { "dependencies": { "ee-first": "1.1.1" } }, "sha512-oVlzkg3ENAhCk2zdv7IJwd/QUD4z2RxRwpkcGY8psCVcCYZNq4wYnVWALHM+brtuJjePWiYF/ClmuDr8Ch5+kg=="],
 
